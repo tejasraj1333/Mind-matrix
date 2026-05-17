@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.yatrimitra.app.DataValidationTest" tests="42" skipped="0" failures="0" errors="0" timestamp="2026-05-16T19:40:05" hostname="LAPTOP-SFPNE8O6" time="0.217">
+  <properties/>
+  <testcase name="all routes have at least 2 stops" classname="com.yatrimitra.app.DataValidationTest" time="0.14"/>
+  <testcase name="interpolation clamps t below 0" classname="com.yatrimitra.app.DataValidationTest" time="0.005"/>
+  <testcase name="vehicle default isMoving is true" classname="com.yatrimitra.app.DataValidationTest" time="0.002"/>
+  <testcase name="segment distance is positive for different stops" classname="com.yatrimitra.app.DataValidationTest" time="0.002"/>
+  <testcase name="interpolation at t=0_5 returns midpoint" classname="com.yatrimitra.app.DataValidationTest" time="0.001"/>
+  <testcase name="total number of stops across all routes is 17" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="ROUTE_SCALE_KM is positive" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="interpolation at t=1 returns end position" classname="com.yatrimitra.app.DataValidationTest" time="0.001"/>
+  <testcase name="vehicle copy updates only specified fields" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="amber line has 5 stops" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="state with sample data has correct counts" classname="com.yatrimitra.app.DataValidationTest" time="0.016"/>
+  <testcase name="segment distance between same point is zero" classname="com.yatrimitra.app.DataValidationTest" time="0.001"/>
+  <testcase name="segment distance for unit diagonal is sqrt(2)" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="vehicles start with valid speed" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="vehicles start with zero distance covered" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="default simulation state has no selected vehicle" classname="com.yatrimitra.app.DataValidationTest" time="0.001"/>
+  <testcase name="all stops have non-empty names" classname="com.yatrimitra.app.DataValidationTest" time="0.019"/>
+  <testcase name="speed generation produces varied values" classname="com.yatrimitra.app.DataValidationTest" time="0.006"/>
+  <testcase name="interpolation at t=0 returns start position" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="all routes have non-empty names" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="interpolation at t=0_25 is quarter way" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="default simulation state has zero elapsed time" classname="com.yatrimitra.app.DataValidationTest" time="0.001"/>
+  <testcase name="green line has 6 stops" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="routes list contains exactly 3 routes" classname="com.yatrimitra.app.DataValidationTest" time="0.001"/>
+  <testcase name="all stops have unique IDs across all routes" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="route lengths are reasonable - between 1 and 30 km" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="all vehicles have unique IDs" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="generated speed is always between 15 and 60 km_h" classname="com.yatrimitra.app.DataValidationTest" time="0.008"/>
+  <testcase name="vehicles start at the first stop of their route" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="each vehicle references a valid route" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="vehicles start at stop index 0" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="state copy preserves unchanged fields" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="default simulation state has empty vehicles" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="all routes have unique IDs" classname="com.yatrimitra.app.DataValidationTest" time="0.001"/>
+  <testcase name="all stop coordinates are in normalized range 0 to 1" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="default simulation state is not running" classname="com.yatrimitra.app.DataValidationTest" time="0.001"/>
+  <testcase name="blue line has 6 stops" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="interpolation clamps t above 1" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="scaled segment distance produces km values" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="segment distance is symmetric" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="initial vehicles count matches route count" classname="com.yatrimitra.app.DataValidationTest" time="0.0"/>
+  <testcase name="route length in km is positive for all routes" classname="com.yatrimitra.app.DataValidationTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

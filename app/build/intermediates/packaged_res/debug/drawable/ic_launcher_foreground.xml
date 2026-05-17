@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Bus icon foreground for adaptive icon -->
+    <!-- White bus shape centered in the safe zone (24dp inset = 18..90 viewport) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,36 L64,36 C67.3,36 70,38.7 70,42 L70,62 C70,63.1 69.1,64 68,64 L66,64 L66,66 C66,67.1 65.1,68 64,68 C62.9,68 62,67.1 62,66 L62,64 L46,64 L46,66 C46,67.1 45.1,68 44,68 C42.9,68 42,67.1 42,66 L42,64 L40,64 C38.9,64 38,63.1 38,62 L38,42 C38,38.7 40.7,36 44,36 Z"/>
+    <!-- Windshield -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M42,40 L66,40 L66,48 L42,48 Z"/>
+    <!-- Left headlight -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M42,58 A2,2 0 1,1 46,58 A2,2 0 1,1 42,58 Z"/>
+    <!-- Right headlight -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M62,58 A2,2 0 1,1 66,58 A2,2 0 1,1 62,58 Z"/>
+</vector>

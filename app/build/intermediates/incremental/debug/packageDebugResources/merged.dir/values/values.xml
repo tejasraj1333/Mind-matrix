@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="ic_launcher_background">#2E7D32</color>
+    <color name="surface_dark">#FF121212</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="yatri_green">#FF2E7D32</color>
+    <color name="yatri_teal">#FF00897B</color>
+    <string name="app_name">Yatri-Mitra</string>
+    <style name="Theme.YatriMitra" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/surface_dark</item>
+        <item name="android:navigationBarColor">@color/surface_dark</item>
+    </style>
+    <style name="Theme.YatriMitra.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/yatri_green</item>
+        <item name="postSplashScreenTheme">@style/Theme.YatriMitra</item>
+    </style>
+</resources>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Green circle background -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M24,24 m-24,0 a24,24 0 1,1 48,0 a24,24 0 1,1 -48,0"/>
+    <!-- White bus body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M16,15 L32,15 C34.2,15 36,16.8 36,19 L36,31 C36,31.6 35.6,32 35,32 L34,32 L34,33.5 C34,34.3 33.3,35 32.5,35 C31.7,35 31,34.3 31,33.5 L31,32 L17,32 L17,33.5 C17,34.3 16.3,35 15.5,35 C14.7,35 14,34.3 14,33.5 L14,32 L13,32 C12.4,32 12,31.6 12,31 L12,19 C12,16.8 13.8,15 16,15 Z"/>
+    <!-- Windshield -->
+    <path
+        android:fillColor="#2E7D32"
+        android:pathData="M14,18 L34,18 L34,23 L14,23 Z"/>
+    <!-- Left headlight -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M15,28.5 A1.5,1.5 0 1,1 18,28.5 A1.5,1.5 0 1,1 15,28.5 Z"/>
+    <!-- Right headlight -->
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M30,28.5 A1.5,1.5 0 1,1 33,28.5 A1.5,1.5 0 1,1 30,28.5 Z"/>
+</vector>

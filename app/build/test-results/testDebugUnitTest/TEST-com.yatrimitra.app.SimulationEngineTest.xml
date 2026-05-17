@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.yatrimitra.app.SimulationEngineTest" tests="19" skipped="0" failures="0" errors="0" timestamp="2026-05-16T19:40:05" hostname="LAPTOP-SFPNE8O6" time="0.072">
+  <properties/>
+  <testcase name="remaining distance decreases as vehicle advances" classname="com.yatrimitra.app.SimulationEngineTest" time="0.003"/>
+  <testcase name="advancing with zero dt produces no movement" classname="com.yatrimitra.app.SimulationEngineTest" time="0.0"/>
+  <testcase name="vehicle eventually reaches next stop with large dt" classname="com.yatrimitra.app.SimulationEngineTest" time="0.043"/>
+  <testcase name="segment distance km is positive" classname="com.yatrimitra.app.SimulationEngineTest" time="0.0"/>
+  <testcase name="stopped vehicle does not move" classname="com.yatrimitra.app.SimulationEngineTest" time="0.0"/>
+  <testcase name="custom config is respected by engine" classname="com.yatrimitra.app.SimulationEngineTest" time="0.001"/>
+  <testcase name="average speed is correct for known values" classname="com.yatrimitra.app.SimulationEngineTest" time="0.0"/>
+  <testcase name="interpolate at t=1 returns end" classname="com.yatrimitra.app.SimulationEngineTest" time="0.0"/>
+  <testcase name="segment distance same point is zero" classname="com.yatrimitra.app.SimulationEngineTest" time="0.0"/>
+  <testcase name="ETA is zero when speed is zero" classname="com.yatrimitra.app.SimulationEngineTest" time="0.0"/>
+  <testcase name="ETA decreases with higher speed" classname="com.yatrimitra.app.SimulationEngineTest" time="0.0"/>
+  <testcase name="average speed of empty list is zero" classname="com.yatrimitra.app.SimulationEngineTest" time="0.001"/>
+  <testcase name="interpolate at t=0 returns start" classname="com.yatrimitra.app.SimulationEngineTest" time="0.0"/>
+  <testcase name="ETA is positive when vehicle has distance to cover" classname="com.yatrimitra.app.SimulationEngineTest" time="0.0"/>
+  <testcase name="vehicle wraps around route (circular)" classname="com.yatrimitra.app.SimulationEngineTest" time="0.018"/>
+  <testcase name="generated speed within configured bounds" classname="com.yatrimitra.app.SimulationEngineTest" time="0.001"/>
+  <testcase name="segment distance is symmetric" classname="com.yatrimitra.app.SimulationEngineTest" time="0.0"/>
+  <testcase name="interpolate clamps negative t to 0" classname="com.yatrimitra.app.SimulationEngineTest" time="0.001"/>
+  <testcase name="vehicles move forward after advancement" classname="com.yatrimitra.app.SimulationEngineTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

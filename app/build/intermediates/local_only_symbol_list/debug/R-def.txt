@@ -1,0 +1,17 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color ic_launcher_background
+color surface_dark
+color white
+color yatri_green
+color yatri_teal
+drawable ic_launcher
+drawable ic_launcher_foreground
+mipmap ic_launcher
+mipmap ic_launcher_round
+string app_name
+style Theme.YatriMitra
+style Theme.YatriMitra.Splash
+xml backup_rules
+xml data_extraction_rules

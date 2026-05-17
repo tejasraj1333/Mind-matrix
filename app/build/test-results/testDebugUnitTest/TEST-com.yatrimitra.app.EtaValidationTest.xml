@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.yatrimitra.app.EtaValidationTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2026-05-16T19:40:05" hostname="LAPTOP-SFPNE8O6" time="0.008">
+  <properties/>
+  <testcase name="remaining distance is zero when already at target stop" classname="com.yatrimitra.app.EtaValidationTest" time="0.001"/>
+  <testcase name="ETA for 30 km_h 2km within tolerance ±0_5 min" classname="com.yatrimitra.app.EtaValidationTest" time="0.0"/>
+  <testcase name="multi-segment ETA accumulates correctly" classname="com.yatrimitra.app.EtaValidationTest" time="0.001"/>
+  <testcase name="ETA countdown - decreases over simulation ticks" classname="com.yatrimitra.app.EtaValidationTest" time="0.002"/>
+  <testcase name="ETA is zero when speed is zero" classname="com.yatrimitra.app.EtaValidationTest" time="0.0"/>
+  <testcase name="ETA approaches near-zero when vehicle is close to target" classname="com.yatrimitra.app.EtaValidationTest" time="0.001"/>
+  <testcase name="ETA with real sample data is within reasonable range" classname="com.yatrimitra.app.EtaValidationTest" time="0.0"/>
+  <testcase name="ETA at 60 km_h over 5 km equals 5 min" classname="com.yatrimitra.app.EtaValidationTest" time="0.0"/>
+  <testcase name="ETA at 30 km_h over 2 km equals 4 min" classname="com.yatrimitra.app.EtaValidationTest" time="0.001"/>
+  <testcase name="remaining distance for empty route is zero" classname="com.yatrimitra.app.EtaValidationTest" time="0.0"/>
+  <testcase name="wrap-around ETA from last stop toward first" classname="com.yatrimitra.app.EtaValidationTest" time="0.0"/>
+  <testcase name="ETA for 60 km_h 5km within tolerance ±0_5 min" classname="com.yatrimitra.app.EtaValidationTest" time="0.0"/>
+  <testcase name="ETA at 20 km_h over 10 km equals 30 min" classname="com.yatrimitra.app.EtaValidationTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
